@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lustgarten Foundation — Meta Ads Opportunity</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:    #0D2137;
+    --navy2:   #0A1929;
+    --teal:    #0A7EA4;
+    --teal2:   #0D9EC8;
+    --tealLt:  #D6EFF7;
+    --gold:    #F59E0B;
+    --goldLt:  #FEF3C7;
+    --coral:   #EF4444;
+    --green:   #10B981;
+    --purple:  #8B5CF6;
+    --white:   #FFFFFF;
+    --off:     #F4F9FC;
+    --gray:    #64748B;
+    --text:    #1E293B;
+    --border:  #E2EEF5;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ─────────────────────────────────────────────────── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, rgba(10,126,164,0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(245,158,11,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    opacity: 0;
+    animation: fadeUp 0.6s ease forwards 0.2s;
+  }
+
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(52px, 7vw, 96px);
+    line-height: 1.0;
+    color: var(--white);
+    max-width: 800px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.4s;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--teal2);
+  }
+
+  .hero-sub {
+    font-size: 18px;
+    color: rgba(255,255,255,0.55);
+    margin-top: 28px;
+    max-width: 560px;
+    line-height: 1.6;
+    font-weight: 300;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.6s;
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 48px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.8s;
+  }
+
+  .hero-stat { border-left: 2px solid var(--teal); padding-left: 20px; }
+  .hero-stat .val {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    color: var(--white);
+    line-height: 1;
+  }
+  .hero-stat .lbl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    margin-top: 4px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .scroll-cta {
+    position: absolute;
+    bottom: 40px; left: 60px;
+    display: flex; align-items: center; gap: 12px;
+    font-size: 12px; color: rgba(255,255,255,0.3);
+    letter-spacing: 2px; text-transform: uppercase;
+    font-family: 'DM Mono', monospace;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 1.2s;
+  }
+  .scroll-cta::before {
+    content: '';
+    width: 40px; height: 1px;
+    background: rgba(255,255,255,0.2);
+  }
+
+  /* ── NAV ──────────────────────────────────────────────────── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(13,33,55,0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    color: var(--white);
+  }
+  .nav-logo span { color: var(--teal); }
+
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+
+  /* ── SECTIONS ─────────────────────────────────────────────── */
+  section {
+    padding: 100px 60px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--teal);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .section-tag::after {
+    content: '';
+    flex: 1;
+    max-width: 60px;
+    height: 1px;
+    background: var(--teal);
+    opacity: 0.4;
+  }
+
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+
+  .section-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.45);
+    font-weight: 300;
+    margin-bottom: 60px;
+    max-width: 560px;
+    line-height: 1.6;
+  }
+
+  /* ── METRIC CARDS ─────────────────────────────────────────── */
+  .metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+
+  .metric-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 32px 28px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .metric-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(10,126,164,0.3);
+  }
+  .metric-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent, var(--teal));
+  }
+  .metric-card .card-val {
+    font-family: 'DM Serif Display', serif;
+    font-size: 38px;
+    color: var(--accent, var(--teal));
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .metric-card .card-lbl {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+  .metric-card .card-formula {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: rgba(255,255,255,0.25);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── CHART SECTION ────────────────────────────────────────── */
+  .chart-wrap {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 20px;
+    padding: 40px;
+  }
+
+  .chart-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 32px;
+    letter-spacing: 0.5px;
+  }
+
+  /* Bar chart */
+  .bar-chart { display: flex; align-items: flex-end; gap: 16px; height: 200px; }
+  .bar-group { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .bar-outer { width: 100%; display: flex; align-items: flex-end; height: 160px; }
+  .bar {
+    width: 100%;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+    transition: opacity 0.2s;
+    cursor: default;
+  }
+  .bar:hover { opacity: 0.85; }
+  .bar-val {
+    position: absolute;
+    top: -28px; left: 50%;
+    transform: translateX(-50%);
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+  .bar-lbl {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    font-family: 'DM Mono', monospace;
+    text-align: center;
+  }
+  .bar-sub {
+    font-size: 10px;
+    color: rgba(255,255,255,0.25);
+    font-family: 'DM Mono', monospace;
+    text-align: center;
+    margin-top: -4px;
+  }
+
+  /* ── TWO-COL LAYOUT ───────────────────────────────────────── */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+  /* ── SEASONALITY ──────────────────────────────────────────── */
+  .season-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+  .season-card {
+    border-radius: 16px;
+    padding: 28px 24px;
+    border: 1px solid rgba(255,255,255,0.08);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s;
+  }
+  .season-card:hover { transform: translateY(-3px); }
+  .season-card.highlight {
+    background: rgba(245,158,11,0.08);
+    border-color: rgba(245,158,11,0.3);
+  }
+  .season-card:not(.highlight) { background: rgba(255,255,255,0.03); }
+
+  .season-q {
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+  }
+  .season-roas {
+    font-family: 'DM Serif Display', serif;
+    font-size: 44px;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .season-roas-lbl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+  .season-cv {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+  .season-meta {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    line-height: 1.5;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .season-badge {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 9px;
+    font-weight: 600;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+
+  /* ── BUDGET SIMULATOR ─────────────────────────────────────── */
+  .simulator {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: 50px;
+  }
+
+  .sim-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 48px;
+  }
+
+  .slider-group { margin-bottom: 36px; }
+  .slider-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  .slider-label span:first-child {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+  }
+  .slider-label .slider-val {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--teal);
+  }
+
+  input[type=range] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 4px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 2px;
+    outline: none;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: var(--teal);
+    cursor: pointer;
+    box-shadow: 0 0 0 4px rgba(10,126,164,0.2);
+    transition: box-shadow 0.2s;
+  }
+  input[type=range]::-webkit-slider-thumb:hover {
+    box-shadow: 0 0 0 8px rgba(10,126,164,0.15);
+  }
+
+  .phase-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+  .phase-tab {
+    padding: 8px 20px;
+    border-radius: 40px;
+    font-size: 12px;
+    font-family: 'DM Mono', monospace;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: transparent;
+    color: rgba(255,255,255,0.4);
+    transition: all 0.2s;
+  }
+  .phase-tab.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: var(--white);
+  }
+
+  .sim-results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .sim-result {
+    background: rgba(255,255,255,0.04);
+    border-radius: 12px;
+    padding: 24px 20px;
+    border: 1px solid rgba(255,255,255,0.06);
+    text-align: center;
+    transition: all 0.3s;
+  }
+  .sim-result .r-val {
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    color: var(--teal);
+    margin-bottom: 6px;
+    transition: all 0.3s;
+  }
+  .sim-result .r-lbl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+  }
+
+  .vs-google {
+    margin-top: 20px;
+    padding: 16px 24px;
+    background: rgba(10,126,164,0.08);
+    border: 1px solid rgba(10,126,164,0.2);
+    border-radius: 12px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    font-family: 'DM Mono', monospace;
+    text-align: center;
+  }
+  .vs-google strong { color: var(--teal); }
+
+  /* ── AUDIENCE CARDS ───────────────────────────────────────── */
+  .audience-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
+  .aud-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    gap: 24px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .aud-card:hover {
+    border-color: rgba(10,126,164,0.3);
+    transform: translateY(-2px);
+  }
+
+  .aud-num {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .aud-body {}
+  .aud-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .aud-why {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+  .aud-reach {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--teal);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── MESSAGING ────────────────────────────────────────────── */
+  .msg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+  .msg-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 16px;
+    padding: 28px;
+    transition: transform 0.2s;
+  }
+  .msg-card:hover { transform: translateY(-2px); }
+
+  .msg-icon {
+    font-size: 28px;
+    margin-bottom: 14px;
+  }
+  .msg-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .msg-examples {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    line-height: 1.7;
+    font-style: italic;
+  }
+  .msg-meta {
+    margin-top: 14px;
+    font-size: 11px;
+    font-family: 'DM Mono', monospace;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+  }
+
+  /* ── ROADMAP ──────────────────────────────────────────────── */
+  .roadmap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; }
+  .roadmap::before {
+    content: '';
+    position: absolute;
+    top: 28px; left: 12%; right: 12%;
+    height: 1px;
+    background: linear-gradient(90deg, var(--teal), var(--gold));
+    opacity: 0.3;
+  }
+
+  .rm-step { padding: 20px; text-align: center; }
+  .rm-dot {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    position: relative;
+    z-index: 1;
+  }
+  .rm-week {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+  }
+  .rm-items {
+    list-style: none;
+    text-align: left;
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    line-height: 2;
+  }
+  .rm-items li::before {
+    content: '→ ';
+    color: var(--teal);
+  }
+
+  /* ── PREREQS ──────────────────────────────────────────────── */
+  .prereq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
+  .prereq-card {
+    background: rgba(255,255,255,0.03);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    gap: 20px;
+    border: 1px solid rgba(255,255,255,0.07);
+  }
+  .prereq-card.urgent { border-color: rgba(239,68,68,0.3); background: rgba(239,68,68,0.04); }
+
+  .prereq-num {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .prereq-body .prereq-title {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .urgent-badge {
+    font-size: 9px;
+    background: var(--coral);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+  }
+  .prereq-body p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    margin-bottom: 12px;
+  }
+  .prereq-action {
+    font-size: 11px;
+    font-family: 'DM Mono', monospace;
+    color: var(--teal);
+    background: rgba(10,126,164,0.08);
+    padding: 8px 14px;
+    border-radius: 8px;
+    line-height: 1.5;
+  }
+
+  /* ── DIVIDER ──────────────────────────────────────────────── */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,0.05);
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  /* ── FOOTER ───────────────────────────────────────────────── */
+  footer {
+    padding: 60px;
+    text-align: center;
+    color: rgba(255,255,255,0.2);
+    font-size: 12px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+  }
+
+  /* ── ANIMATIONS ───────────────────────────────────────────── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* stagger children */
+  .reveal-stagger > * {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal-stagger.visible > *:nth-child(1) { opacity:1; transform:none; transition-delay:0.05s; }
+  .reveal-stagger.visible > *:nth-child(2) { opacity:1; transform:none; transition-delay:0.15s; }
+  .reveal-stagger.visible > *:nth-child(3) { opacity:1; transform:none; transition-delay:0.25s; }
+  .reveal-stagger.visible > *:nth-child(4) { opacity:1; transform:none; transition-delay:0.35s; }
+  .reveal-stagger.visible > *:nth-child(5) { opacity:1; transform:none; transition-delay:0.45s; }
+  .reveal-stagger.visible > *:nth-child(6) { opacity:1; transform:none; transition-delay:0.55s; }
+
+  /* counter animation */
+  .count-up { display: inline-block; }
+
+  /* ── RESPONSIVE ───────────────────────────────────────────── */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    section { padding: 60px 24px; }
+    .hero { padding: 100px 24px 60px; }
+    .metrics-grid { grid-template-columns: repeat(2,1fr); }
+    .season-grid { grid-template-columns: repeat(2,1fr); }
+    .two-col, .three-col { grid-template-columns: 1fr; }
+    .sim-top { grid-template-columns: 1fr; gap: 32px; }
+    .sim-results { grid-template-columns: repeat(2,1fr); }
+    .audience-grid { grid-template-columns: 1fr; }
+    .msg-grid { grid-template-columns: 1fr; }
+    .roadmap { grid-template-columns: 1fr; }
+    .roadmap::before { display: none; }
+    .prereq-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 24px; }
+    .scroll-cta { left: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Lustgarten <span>× Meta</span></div>
+  <ul class="nav-links">
+    <li><a href="#performance">Performance</a></li>
+    <li><a href="#seasonality">Seasonality</a></li>
+    <li><a href="#simulator">Simulator</a></li>
+    <li><a href="#audiences">Audiences</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <p class="hero-tag">Meta Ads Opportunity — April 2026</p>
+  <h1>Why Meta Ads is the <em>next growth lever</em> for Lustgarten</h1>
+  <p class="hero-sub">3 years of Google Ads data proves the donor demand is real. Here's how Meta extends that reach — and what the numbers say about the opportunity.</p>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="val">$1,104,360</div>
+      <div class="lbl">Conv. Value — 3 Years</div>
+    </div>
+    <div class="hero-stat">
+      <div class="val">2.76x</div>
+      <div class="lbl">Google ROAS</div>
+    </div>
+    <div class="hero-stat">
+      <div class="val">5,268</div>
+      <div class="lbl">Donors Tracked</div>
+    </div>
+    <div class="hero-stat">
+      <div class="val">5.01x</div>
+      <div class="lbl">Q4 ROAS (Holiday)</div>
+    </div>
+  </div>
+  <div class="scroll-cta">Scroll to explore</div>
+</div>
+
+<!-- PERFORMANCE -->
+<section id="performance">
+  <p class="section-tag reveal">Google Ads — 3-Year Verified Data</p>
+  <h2 class="section-title reveal">The foundation is strong.</h2>
+  <p class="section-sub reveal">Every number below is pulled directly from Google Ads (Apr 2023 – Apr 2026) and verified against the platform UI.</p>
+
+  <div class="metrics-grid reveal-stagger">
+    <div class="metric-card" style="--accent: var(--teal)">
+      <div class="card-val">$400,151</div>
+      <div class="card-lbl">Total 3-Year<br>Ad Spend</div>
+      <div class="card-formula">Apr 2023 – Apr 2026</div>
+    </div>
+    <div class="metric-card" style="--accent: #F59E0B">
+      <div class="card-val">$1,104,360</div>
+      <div class="card-lbl">Total Conversion Value<br>(Donation Revenue)</div>
+      <div class="card-formula">Actual donations tracked by Google</div>
+    </div>
+    <div class="metric-card" style="--accent: var(--green)">
+      <div class="card-val">5,268</div>
+      <div class="card-lbl">Total Conversions<br>(Verified Donations)</div>
+      <div class="card-formula">CPL: $75.96 per donation</div>
+    </div>
+    <div class="metric-card" style="--accent: var(--coral)">
+      <div class="card-val">2.76x</div>
+      <div class="card-lbl">Overall ROAS<br>(CV ÷ Spend)</div>
+      <div class="card-formula">$1,104,360 ÷ $400,151</div>
+    </div>
+  </div>
+
+  <!-- YoY chart -->
+  <div class="chart-wrap reveal" style="margin-top: 20px;">
+    <div class="chart-title">Year-over-Year — Conv. Value & ROAS</div>
+    <div class="two-col" style="gap: 60px; align-items: end;">
+      <div>
+        <div style="font-size:11px;color:rgba(255,255,255,0.3);font-family:'DM Mono',monospace;margin-bottom:16px;">CONVERSION VALUE ($)</div>
+        <div class="bar-chart">
+          <div class="bar-group">
+            <div class="bar-outer">
+              <div class="bar" style="height:74%;background:linear-gradient(180deg,#0D9EC8,#065F7D);">
+                <span class="bar-val" style="color:#0D9EC8">$322,676</span>
+              </div>
+            </div>
+            <div class="bar-lbl">2023</div>
+            <div class="bar-sub">ROAS 3.29x</div>
+          </div>
+          <div class="bar-group">
+            <div class="bar-outer">
+              <div class="bar" style="height:59%;background:linear-gradient(180deg,#EF4444,#991B1B);">
+                <span class="bar-val" style="color:#EF4444">$257,360</span>
+              </div>
+            </div>
+            <div class="bar-lbl">2024</div>
+            <div class="bar-sub">ROAS 1.89x</div>
+          </div>
+          <div class="bar-group">
+            <div class="bar-outer">
+              <div class="bar" style="height:100%;background:linear-gradient(180deg,#10B981,#065F46);">
+                <span class="bar-val" style="color:#10B981">$434,168</span>
+              </div>
+            </div>
+            <div class="bar-lbl">2025</div>
+            <div class="bar-sub">ROAS 3.25x</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.5);line-height:1.8;margin-bottom:24px;">
+          2025 was the <strong style="color:var(--green)">strongest year on record</strong> — $434,168 in donation revenue, ROAS recovering to 3.25x, and CPL dropping to its lowest at <strong style="color:var(--green)">$65.22 per donation</strong>.
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="background:rgba(255,255,255,0.04);border-radius:10px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);font-family:'DM Mono',monospace;">2023 SPEND → CV</span>
+            <span style="font-size:13px;color:var(--white);">$98,220 → $322,676</span>
+          </div>
+          <div style="background:rgba(255,255,255,0.04);border-radius:10px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);font-family:'DM Mono',monospace;">2024 SPEND → CV</span>
+            <span style="font-size:13px;color:var(--white);">$135,824 → $257,360</span>
+          </div>
+          <div style="background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.2);border-radius:10px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);font-family:'DM Mono',monospace;">2025 SPEND → CV</span>
+            <span style="font-size:13px;color:var(--green);font-weight:600;">$133,431 → $434,168</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SEASONALITY -->
+<section id="seasonality">
+  <p class="section-tag reveal">Seasonality</p>
+  <h2 class="section-title reveal">Q4 is the <em style="color:var(--gold)">goldmine.</em></h2>
+  <p class="section-sub reveal">Across all 3 years combined, Q4 generates 53% of annual donation revenue from a single quarter — at nearly 3x the ROAS of any other period.</p>
+
+  <div class="season-grid reveal-stagger">
+    <div class="season-card">
+      <div class="season-q" style="color:var(--teal)">Q1 — Jan to Mar</div>
+      <div class="season-roas" style="color:var(--teal)">1.95x</div>
+      <div class="season-roas-lbl">ROAS</div>
+      <div class="season-cv" style="color:rgba(255,255,255,0.7);">$189,168 conv. value</div>
+      <div class="season-meta">$96,847 spend · 1,146 donations<br><br>New Year giving momentum. Good for Meta retargeting of Q4 donors.</div>
+    </div>
+    <div class="season-card">
+      <div class="season-q" style="color:var(--teal)">Q2 — Apr to Jun</div>
+      <div class="season-roas" style="color:var(--teal)">1.71x</div>
+      <div class="season-roas-lbl">ROAS</div>
+      <div class="season-cv" style="color:rgba(255,255,255,0.7);">$162,379 conv. value</div>
+      <div class="season-meta">$94,798 spend · 1,020 donations<br><br>Steady baseline. Use Meta here to build awareness audiences for Q4.</div>
+    </div>
+    <div class="season-card">
+      <div class="season-q" style="color:var(--teal)">Q3 — Jul to Sep</div>
+      <div class="season-roas" style="color:var(--teal)">1.84x</div>
+      <div class="season-roas-lbl">ROAS</div>
+      <div class="season-cv" style="color:rgba(255,255,255,0.7);">$170,335 conv. value</div>
+      <div class="season-meta">$92,342 spend · 916 donations<br><br>Pre-Q4 build period. Launch Meta retargeting now to prime the funnel.</div>
+    </div>
+    <div class="season-card highlight">
+      <div class="season-badge">★ PEAK SEASON</div>
+      <div class="season-q" style="color:var(--gold)">Q4 — Oct to Dec</div>
+      <div class="season-roas" style="color:var(--gold)">5.01x</div>
+      <div class="season-roas-lbl">ROAS</div>
+      <div class="season-cv" style="color:var(--gold);font-weight:600;">$582,479 conv. value</div>
+      <div class="season-meta" style="border-top-color:rgba(245,158,11,0.2);">$116,162 spend · 2,187 donations<br><br>53% of annual CV. Giving Tuesday + Year-End drives nearly 3x ROAS vs other quarters. <strong style="color:var(--gold)">Meta must be live before October.</strong></div>
+    </div>
+  </div>
+
+  <!-- Q4 by year -->
+  <div class="chart-wrap reveal" style="margin-top: 32px;">
+    <div class="chart-title">Q4 ROAS by Year — Holiday Season Performance</div>
+    <div class="bar-chart" style="height:180px;">
+      <div class="bar-group">
+        <div class="bar-outer">
+          <div class="bar" style="height:88%;background:linear-gradient(180deg,#0D9EC8,#065F7D);">
+            <span class="bar-val" style="color:#0D9EC8">5.84x</span>
+          </div>
+        </div>
+        <div class="bar-lbl">Q4 2023</div>
+        <div class="bar-sub">$217,588 ÷ $37,227</div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-outer">
+          <div class="bar" style="height:46%;background:linear-gradient(180deg,#EF4444,#991B1B);">
+            <span class="bar-val" style="color:#EF4444">3.08x</span>
+          </div>
+        </div>
+        <div class="bar-lbl">Q4 2024</div>
+        <div class="bar-sub">$119,873 ÷ $38,905</div>
+      </div>
+      <div class="bar-group">
+        <div class="bar-outer">
+          <div class="bar" style="height:100%;background:linear-gradient(180deg,#F59E0B,#B45309);">
+            <span class="bar-val" style="color:#F59E0B">6.12x</span>
+          </div>
+        </div>
+        <div class="bar-lbl">Q4 2025</div>
+        <div class="bar-sub">$245,018 ÷ $40,029</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SIMULATOR -->
+<section id="simulator">
+  <p class="section-tag reveal">Interactive Budget Simulator</p>
+  <h2 class="section-title reveal">Model your <em style="color:var(--teal)">Meta investment.</em></h2>
+  <p class="section-sub reveal">Adjust the monthly budget and target ROAS to see projected Meta performance. Google benchmarks are shown as reference.</p>
+
+  <div class="simulator reveal">
+    <div class="phase-tabs">
+      <button class="phase-tab active" onclick="setPhase(1,this)">Phase 1 — Test</button>
+      <button class="phase-tab" onclick="setPhase(2,this)">Phase 2 — Scale</button>
+      <button class="phase-tab" onclick="setPhase(3,this)">Phase 3 — Q4 Push</button>
+    </div>
+
+    <div class="sim-top">
+      <div>
+        <div class="slider-group">
+          <div class="slider-label">
+            <span>Monthly Budget</span>
+            <span class="slider-val" id="budgetVal">$4,000</span>
+          </div>
+          <input type="range" id="budgetSlider" min="1000" max="25000" step="500" value="4000" oninput="updateSim()">
+          <div style="display:flex;justify-content:space-between;font-size:10px;color:rgba(255,255,255,0.2);font-family:'DM Mono',monospace;margin-top:6px;">
+            <span>$1K</span><span>$25K</span>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-label">
+            <span>Target ROAS</span>
+            <span class="slider-val" id="roasVal">1.0x</span>
+          </div>
+          <input type="range" id="roasSlider" min="0.5" max="6" step="0.1" value="1.0" oninput="updateSim()">
+          <div style="display:flex;justify-content:space-between;font-size:10px;color:rgba(255,255,255,0.2);font-family:'DM Mono',monospace;margin-top:6px;">
+            <span>0.5x</span><span>6.0x</span>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-label">
+            <span>Campaign Duration (months)</span>
+            <span class="slider-val" id="monthsVal">3 months</span>
+          </div>
+          <input type="range" id="monthsSlider" min="1" max="12" step="1" value="3" oninput="updateSim()">
+          <div style="display:flex;justify-content:space-between;font-size:10px;color:rgba(255,255,255,0.2);font-family:'DM Mono',monospace;margin-top:6px;">
+            <span>1 mo</span><span>12 mo</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.3);font-family:'DM Mono',monospace;letter-spacing:1px;margin-bottom:16px;">GOOGLE ADS BENCHMARKS (3-Year Verified)</div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;justify-content:space-between;padding:12px 16px;background:rgba(255,255,255,0.03);border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);">Overall ROAS</span>
+            <span style="font-size:13px;color:var(--teal);font-family:'DM Mono',monospace;">2.76x</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:12px 16px;background:rgba(255,255,255,0.03);border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);">Q4 ROAS</span>
+            <span style="font-size:13px;color:var(--gold);font-family:'DM Mono',monospace;">5.01x</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:12px 16px;background:rgba(255,255,255,0.03);border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);">CPL (per donation)</span>
+            <span style="font-size:13px;color:var(--white);font-family:'DM Mono',monospace;">$75.96</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;padding:12px 16px;background:rgba(255,255,255,0.03);border-radius:8px;border:1px solid rgba(255,255,255,0.06);">
+            <span style="font-size:12px;color:rgba(255,255,255,0.4);">Avg. CPC</span>
+            <span style="font-size:13px;color:var(--white);font-family:'DM Mono',monospace;">$8.45</span>
+          </div>
+          <div style="font-size:11px;color:rgba(255,255,255,0.2);font-family:'DM Mono',monospace;margin-top:4px;line-height:1.5;">Meta Phase 1 starts conservative — the channel learns over time. Expect ROAS to improve each quarter as pixel data matures.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="font-size:12px;color:rgba(255,255,255,0.3);font-family:'DM Mono',monospace;letter-spacing:1px;margin-bottom:16px;">PROJECTED META RESULTS</div>
+    <div class="sim-results">
+      <div class="sim-result">
+        <div class="r-val" id="projSpend">$12,000</div>
+        <div class="r-lbl">Total Spend</div>
+      </div>
+      <div class="sim-result">
+        <div class="r-val" id="projCV">$12,000</div>
+        <div class="r-lbl">Projected Conv. Value</div>
+      </div>
+      <div class="sim-result">
+        <div class="r-val" id="projDonations">158</div>
+        <div class="r-lbl">Est. Donations</div>
+      </div>
+      <div class="sim-result">
+        <div class="r-val" id="projCPL">$75.96</div>
+        <div class="r-lbl">Est. CPL</div>
+      </div>
+    </div>
+    <div class="vs-google" id="vsGoogle">
+      At this budget, Meta would generate an estimated <strong id="vsGoogleText">$12,000</strong> in donation revenue over 3 months — adding to Google's existing $1,104,360.
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- AUDIENCES -->
+<section id="audiences">
+  <p class="section-tag reveal">Target Audiences</p>
+  <h2 class="section-title reveal">4 audiences, <em style="color:var(--teal)">ready to activate.</em></h2>
+  <p class="section-sub reveal">Google Ads data identifies exactly who donates — Meta lets us find more of them.</p>
+
+  <div class="audience-grid reveal-stagger">
+    <div class="aud-card">
+      <div class="aud-num" style="background:rgba(239,68,68,0.15);color:var(--coral);">1</div>
+      <div class="aud-body">
+        <div class="aud-title">Lookalike from Donor List</div>
+        <div class="aud-why">5,268 verified Google donors = the gold-standard seed audience. Upload CRM emails to Meta → builds LAL 1%, 3%, 5% audiences of people who look like your existing donors.</div>
+        <div class="aud-reach">Est. reach: 500K – 2M users · Highest priority</div>
+      </div>
+    </div>
+    <div class="aud-card">
+      <div class="aud-num" style="background:rgba(245,158,11,0.15);color:var(--gold);">2</div>
+      <div class="aud-body">
+        <div class="aud-title">Website Retargeting</div>
+        <div class="aud-why">47,368 Google clicks over 3 years — many visited lustgarten.org but didn't donate. Meta pixel retargets them with the donation message they almost acted on.</div>
+        <div class="aud-reach">Est. reach: 10K – 50K/month · High priority</div>
+      </div>
+    </div>
+    <div class="aud-card">
+      <div class="aud-num" style="background:rgba(10,126,164,0.15);color:var(--teal);">3</div>
+      <div class="aud-body">
+        <div class="aud-title">Cancer & Charity Affinity</div>
+        <div class="aud-why">Google ad groups confirm Charity Giving and Health-conscious audiences convert well. Meta interest targeting: Cancer awareness, Charitable giving, Health advocacy, Pancreatic cancer.</div>
+        <div class="aud-reach">Est. reach: 2M – 5M users · Medium priority</div>
+      </div>
+    </div>
+    <div class="aud-card">
+      <div class="aud-num" style="background:rgba(16,185,129,0.15);color:var(--green);">4</div>
+      <div class="aud-body">
+        <div class="aud-title">Age 35+ / High Income</div>
+        <div class="aud-why">Brand Search already targets 35+ — the highest-converting demographic on Google. Same profile exists on Meta. HHI top 25%, interests in philanthropy, health research, nonprofits.</div>
+        <div class="aud-reach">Est. reach: 1M – 3M users · Medium priority</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- MESSAGING -->
+<section>
+  <p class="section-tag reveal">Creative Strategy</p>
+  <h2 class="section-title reveal">Messaging themes <em style="color:var(--teal)">already proven</em> on Google.</h2>
+  <p class="section-sub reveal">3 years of Google Ads copy testing identified what resonates with donors. These translate directly into Meta creative.</p>
+
+  <div class="msg-grid reveal-stagger">
+    <div class="msg-card">
+      <div class="msg-icon">💯</div>
+      <div class="msg-title">100% Donation Promise</div>
+      <div class="msg-examples">"100% of your donation funds pancreatic cancer research"<br>"Every dollar goes directly to research"</div>
+      <div class="msg-meta" style="color:var(--green);">Lead with this in first 3 seconds of video</div>
+    </div>
+    <div class="msg-card">
+      <div class="msg-icon">⚡</div>
+      <div class="msg-title">Matched Gift & Urgency</div>
+      <div class="msg-examples">"Double Your Impact"<br>"Your Donation Will Be Doubled"<br>"Every Dollar Matched 5x"</div>
+      <div class="msg-meta" style="color:var(--gold);">Giving Tuesday + Year-End — Q4 ROAS 5.01x proves it works</div>
+    </div>
+    <div class="msg-card">
+      <div class="msg-icon">❤️</div>
+      <div class="msg-title">Emotional Mission</div>
+      <div class="msg-examples">"Help Cure Pancreatic Cancer"<br>"Be Part of the Cure"<br>"Season of Hope" — 8.09x ROAS!</div>
+      <div class="msg-meta" style="color:var(--coral);">Video testimonials — Meta makes this far more powerful than text</div>
+    </div>
+    <div class="msg-card">
+      <div class="msg-icon">🔬</div>
+      <div class="msg-title">Research Impact</div>
+      <div class="msg-examples">"Research Produces Results"<br>"Fund Life-Saving Research"<br>"Largest Private Funder"</div>
+      <div class="msg-meta" style="color:var(--teal);">Carousel format — milestone by milestone storytelling</div>
+    </div>
+    <div class="msg-card">
+      <div class="msg-icon">🕯️</div>
+      <div class="msg-title">In-Memory / Legacy</div>
+      <div class="msg-examples">"Give In-Memory of a Loved One"<br>"Give the Gift of Hope"</div>
+      <div class="msg-meta" style="color:var(--purple);">Meta life-event targeting — higher avg. donation value</div>
+    </div>
+    <div class="msg-card">
+      <div class="msg-icon">📅</div>
+      <div class="msg-title">Seasonal Moments</div>
+      <div class="msg-examples">"Giving Tuesday Donation"<br>"Year-End Donation Match"<br>"Season of Hope"</div>
+      <div class="msg-meta" style="color:var(--gold);">Meta is THE platform for Giving Tuesday campaigns</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <p class="section-tag reveal">Launch Plan</p>
+  <h2 class="section-title reveal">90 days to <em style="color:var(--teal)">Meta-ready.</em></h2>
+  <p class="section-sub reveal">The goal: be fully live, pixel-trained, and audience-ready before Q4 begins in October.</p>
+
+  <div class="roadmap reveal-stagger">
+    <div class="rm-step">
+      <div class="rm-dot" style="background:rgba(239,68,68,0.15);color:var(--coral);">1</div>
+      <div class="rm-week" style="color:var(--coral);">Week 1–2</div>
+      <ul class="rm-items">
+        <li>Verify Meta Business Account</li>
+        <li>Install Meta Pixel via GTM</li>
+        <li>Set up PageView, Donate, Purchase events</li>
+      </ul>
+    </div>
+    <div class="rm-step">
+      <div class="rm-dot" style="background:rgba(245,158,11,0.15);color:var(--gold);">2</div>
+      <div class="rm-week" style="color:var(--gold);">Week 3–4</div>
+      <ul class="rm-items">
+        <li>Upload donor CRM list</li>
+        <li>Build LAL 1%, 3%, 5% audiences</li>
+        <li>Health policy compliance review</li>
+      </ul>
+    </div>
+    <div class="rm-step">
+      <div class="rm-dot" style="background:rgba(10,126,164,0.15);color:var(--teal);">3</div>
+      <div class="rm-week" style="color:var(--teal);">Month 2</div>
+      <ul class="rm-items">
+        <li>Launch Phase 1 ($3–5K/mo)</li>
+        <li>Test 2–3 video creatives</li>
+        <li>Monitor CPM, CTR, early ROAS</li>
+      </ul>
+    </div>
+    <div class="rm-step">
+      <div class="rm-dot" style="background:rgba(16,185,129,0.15);color:var(--green);">4</div>
+      <div class="rm-week" style="color:var(--green);">Month 3+ (Q4)</div>
+      <ul class="rm-items">
+        <li>Scale winning audiences</li>
+        <li>Q4 matched gift push</li>
+        <li>Target 2.5x+ ROAS holiday</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Prerequisites -->
+  <div style="margin-top:80px;">
+    <p class="section-tag reveal">Before Anything Else</p>
+    <h3 class="section-title reveal" style="font-size:32px;">Critical prerequisites.</h3>
+    <p class="section-sub reveal" style="margin-bottom:40px;">These must be completed before any Meta campaigns go live.</p>
+
+    <div class="prereq-grid reveal-stagger">
+      <div class="prereq-card urgent">
+        <div class="prereq-num" style="background:rgba(239,68,68,0.2);color:var(--coral);">1</div>
+        <div class="prereq-body">
+          <div class="prereq-title">Verify Meta Business Account <span class="urgent-badge">URGENT</span></div>
+          <p>Cancer research content means Meta will likely restrict or ban ads without a verified Business account. This is a hard prerequisite — no campaigns go live without it.</p>
+          <div class="prereq-action">Meta Business Manager → Settings → Business Info → Submit verification</div>
+        </div>
+      </div>
+      <div class="prereq-card urgent">
+        <div class="prereq-num" style="background:rgba(239,68,68,0.2);color:var(--coral);">2</div>
+        <div class="prereq-body">
+          <div class="prereq-title">Install Meta Pixel <span class="urgent-badge">URGENT</span></div>
+          <p>The Pixel tracks all website visitors and donation completions — essential for retargeting and lookalike audiences. Every day without it is audience data permanently lost.</p>
+          <div class="prereq-action">Install via Google Tag Manager (already in use for Google Ads)</div>
+        </div>
+      </div>
+      <div class="prereq-card">
+        <div class="prereq-num" style="background:rgba(245,158,11,0.15);color:var(--gold);">3</div>
+        <div class="prereq-body">
+          <div class="prereq-title">Upload Donor CRM List</div>
+          <p>5,268 verified Google donors = the seed audience for Meta Lookalike targeting. The single most powerful audience signal available to Lustgarten on Meta.</p>
+          <div class="prereq-action">Export donor emails → Upload to Meta Custom Audiences (hashed for privacy)</div>
+        </div>
+      </div>
+      <div class="prereq-card">
+        <div class="prereq-num" style="background:rgba(245,158,11,0.15);color:var(--gold);">4</div>
+        <div class="prereq-body">
+          <div class="prereq-title">Health Policy Compliance Review</div>
+          <p>Meta restricts health-related claims. All copy must focus on research funding and mission — avoid 'cure', 'treat', 'diagnose' language in ad text.</p>
+          <div class="prereq-action">Legal/compliance sign-off on all ad copy before any submission</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<footer>
+  Lustgarten Foundation — Meta Ads Opportunity · Based on Google Ads Data Apr 2023 – Apr 2026 · Prepared April 2026
+</footer>
+
+<script>
+  // ── INTERSECTION OBSERVER for reveal animations ────────────
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+  document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => observer.observe(el));
+
+  // ── SIMULATOR ─────────────────────────────────────────────
+  const GOOGLE_CPL = 75.96;
+
+  function fmt(n) {
+    if (n >= 1000000) return '$' + (n/1000000).toFixed(2) + 'M';
+    if (n >= 1000)    return '$' + Math.round(n).toLocaleString();
+    return '$' + n.toFixed(0);
+  }
+
+  function updateSim() {
+    const budget  = parseInt(document.getElementById('budgetSlider').value);
+    const roas    = parseFloat(document.getElementById('roasSlider').value);
+    const months  = parseInt(document.getElementById('monthsSlider').value);
+
+    document.getElementById('budgetVal').textContent = fmt(budget);
+    document.getElementById('roasVal').textContent   = roas.toFixed(1) + 'x';
+    document.getElementById('monthsVal').textContent = months + (months === 1 ? ' month' : ' months');
+
+    const totalSpend = budget * months;
+    const projCV     = totalSpend * roas;
+    const projCPL    = GOOGLE_CPL * (1 + (1 - Math.min(roas / 2.76, 1)) * 0.5);
+    const projDons   = Math.round(totalSpend / projCPL);
+
+    document.getElementById('projSpend').textContent     = fmt(totalSpend);
+    document.getElementById('projCV').textContent        = fmt(projCV);
+    document.getElementById('projDonations').textContent = projDons.toLocaleString();
+    document.getElementById('projCPL').textContent       = '$' + projCPL.toFixed(2);
+
+    const combined = 1104360 + projCV;
+    document.getElementById('vsGoogleText').textContent = fmt(projCV);
+    document.getElementById('vsGoogle').innerHTML = `At this budget, Meta would generate an estimated <strong>${fmt(projCV)}</strong> in donation revenue over ${months} month${months>1?'s':''} — bringing combined Google + Meta conv. value to <strong style="color:var(--teal)">${fmt(combined)}</strong>.`;
+  }
+
+  function setPhase(phase, btn) {
+    document.querySelectorAll('.phase-tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+
+    const presets = {
+      1: { budget: 4000,  roas: 1.0, months: 2 },
+      2: { budget: 6500,  roas: 1.5, months: 2 },
+      3: { budget: 15000, roas: 2.5, months: 3 },
+    };
+    const p = presets[phase];
+    document.getElementById('budgetSlider').value = p.budget;
+    document.getElementById('roasSlider').value   = p.roas;
+    document.getElementById('monthsSlider').value = p.months;
+    updateSim();
+  }
+
+  // Init
+  updateSim();
+
+  // ── SMOOTH NAV HIGHLIGHT ───────────────────────────────────
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 200) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current
+        ? 'var(--teal)' : '';
+    });
+  });
+</script>
+</body>
+</html>
